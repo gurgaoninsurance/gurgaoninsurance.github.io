@@ -649,7 +649,7 @@ body.intro-done .hero-card{animation:rise 1s ease both .45s}
 </a>
 
 <script>
-const SHEET_URL='https://script.google.com/macros/s/AKfycbyUlv_3y39H-5_nJ5i-nP-veXcBLFCGKXE-7zvE3i_Xdv9QWj5VeEE6Vvchqr19PCD13w/exec';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbxtRilS7pXObZ3uP57Mo17NeM6hqed2bg41p7KRPipO0Gn-UiIEeeyEz1rKBZ8NbCGqpQ/exec';
 function sendSheet(d){
   try{ fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(Object.assign({page:location.hash||'#/'},d))}); }catch(e){}
 }
